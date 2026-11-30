@@ -1,0 +1,54 @@
+
+
+Website Pages & Estimated Contents:
+1. Home Page
+- Company introduction and hero section
+- Services overview
+- Featured projects
+- Clients and partners
+
+
+2. About Us
+- Company background
+- Mission, vision, and values
+- Company experience and capabilities
+
+
+3. Services
+- Power Substation & Transmission Line Works
+- Building Construction
+- Construction Project Management
+- Machinery and Equipment Capacity
+
+
+4. Projects
+- Completed construction projects
+- Electrical and transmission projects
+- Villa and residential projects
+- Commercial and institutional projects
+- Project image galleries
+
+
+5. Contact Us
+- Office address and location map
+- Phone numbers and business email
+- Contact inquiry form
+- Social media links
+
+
+Technologies & Tools:
+* Next.js
+* TypeScript
+* Tailwind CSS
+* Resend for mail
+
+
+Hosting & Deployment:
+* Ubuntu VPS (Contabo Cloud VPS 4)
+* Nginx
+* Cloudflare (Domain & DNS)
+* Encryption (SSL Certificate)
+
+
+Website Type: Static website built with Next.js (Static Site Generation / SSG).
+

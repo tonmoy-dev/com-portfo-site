@@ -1,0 +1,70 @@
+﻿Project Requirement Documentation (PRD) 
+
+
+Project Overview
+* Project Name: M.A.B.S.A.M Contracting Est. Portfolio Website
+* Objective: Build a professional, responsive corporate website to showcase the company's engineering construction services, completed projects, mission/vision, and contact channels to prospective clients and partners.
+* Target Audience: Corporate clients, real estate developers, industrial partners, and public works agencies in KSA and beyond.
+
+
+1. Home Page / Landing Page
+* Header / Navigation Bar (Navbar):
+   * Features the official M.A.B.S.A.M logo, brand name, and smooth-scrolling links to key sections (Home, About Us, Services, Projects, Clients, Contact Us).
+* Hero Section:
+   * High-impact visual background featuring construction/engineering imagery paired with the core company title: Mohammed Abdullah Bin Saedan Al Mutairi Contracting Est.
+* About Us Snapshot:
+   * A brief introductory summary highlighting the company's foundation, local ownership, and dedication to engineering, construction, and project management.
+* Services Preview:
+   * High-level cards summarizing core offerings like Power Substation & Transmission Line Works, Building Construction, and Construction Project Management.
+* Projects Showcase:
+   * A curated grid highlighting key completed projects (e.g., NCB Bank Project electricity transmission works, Villa projects, and infrastructural works).
+* Clients Section:
+   * Logo grid displaying trusted partners and corporate clients (e.g., MAN Enterprise, Almajal Alarabi Group - ICT, JAC, Energia).
+* Footer:
+   * Quick links, copyright info, and social media handles (Facebook, Twitter/X, Instagram).
+
+
+2. About Us Page
+* Who We Are:
+   * Detailed company background emphasizing local ownership, multi-disciplinary construction expertise, and commitment to delivering projects on schedule and within budget.
+* Our Mission:
+   * To be a world-class engineering construction company providing efficient, affordable, sustainable, and high-quality, cost-effective services.
+* Our Vision:
+   * To establish the firm as a regional market leader in civil engineering and building construction services.
+* Our Values:
+   * Core corporate pillars focusing on professionalism, integrity, creativity, positive attitude, and lasting client solutions.
+
+
+3. Services Page
+* Power Substation & Transmission Line Civil Works:
+   * Detailed coverage of 5+ years of experience handling earthworks, transformer/outdoor equipment foundations, oil pits, cable trenches, control buildings, fencing, boundary walls, drainage, and internal/access roads.
+* Building Construction:
+   * Comprehensive details on high-rise and low-rise residential buildings, commercial structures, institutional buildings, and villa projects.
+* Construction Project Management:
+   * Overview of expert services covering project planning and management, contract management, construction project supervision, and site inspections.
+* Our Capacity:
+   * Detailed inventory of top-of-the-range machinery, including earth movers, transport equipment, reinforced concrete equipment, and lightweight machinery.
+
+
+4. Projects Page
+* Electrical Scope / Transmission Projects:
+   * Detailed case studies of power transmission and electrical grid works, including substation infrastructure and NCB Bank project electrical scopes.
+* Villa & Residential Projects:
+   * Showcase galleries highlighting high-end villa construction in KSA, featuring exterior masonry, stone finishes, and interior wooden flooring.
+* Other Institutional & Commercial Projects:
+   * Visual documentation of multi-story buildings, community structures, office complexes, and structural development works.
+
+
+5. Contact Us Page
+* Physical Address:
+   * Hi Al Wazarat, Riyadh, Kingdom of Saudi Arabia.
+* Postal Address:
+   * P.O. Box 2005, Riyadh 12624, Saudi Arabia.
+* Direct Mobile Lines:
+   * Multi-line contact numbers (+966 531555960, +966 546645707, +966 596430535).
+* Email & Website:
+   * Official email (mbsalmutairiest@gmail.com / corporate domain) and web portal ([www.mbsalmutairiest.com](https://www.mbsalmutairiest.com)).
+* Interactive Location Map:
+   * Embedded map view pointing to the Riyadh office location for easy client navigation.
+* Social Media Channels:
+   * Direct links to official company profiles on Facebook, Twitter, and Instagram (@mbsalmutairians, @mbsalmutair_eng).
